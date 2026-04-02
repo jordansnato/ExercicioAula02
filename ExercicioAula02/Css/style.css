@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1e293b;
+    background: rgb(236, 236, 235);
+}
+
+header {
+    background: #2c3e50;;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+nav {
+    background: #596477;
+    display: flex;
+    gap: 8px;
+    border-radius: 0 0 5px 5px;
+    padding: 8px 16px;
+}
+
+nav a {
+    color: white;
+    font-size: 1.1rem;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, .15);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+main p {
+    margin-left: 20px;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2563eb;
+    border-left: 12px;
+    padding-left: 12px;
+    margin-left: 12px;
+}
+
+ul {
+    margin-left: 40px;
+}
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    padding: 28px 20px;
+    margin-top: 40px;
+    font-size: .9rem;
+    text-align: center;
+}
+
+.paragrafo {
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 10px 15px;
+    background: #d3d3d3;
+    border-radius: 3px;
+}
+
+.list {
+    font-weight: 600;
+}
+
+.ctt {
+    text-align: center;
+}
+
+.whats {
+    color: #25d366;
+}
+
+.Git {
+    border-radius: 5px;
+    background:rgb(124, 226, 170);
+    color: #4078c0;
+    padding: 10px;
+}
+
+.ancora {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.par {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.Linkedln {
+    padding: 10px;
+    background: lightgrey;
+    border-radius: 5px;
+}
+
+.WhatsApp {
+    padding: 10px;
+    border-radius: 5px;
+    background: rgb(103, 139, 103);
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+     text-decoration: underline;
+}
